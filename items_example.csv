@@ -1,0 +1,6 @@
+prancha,rev_de,rev_para,categoria,trecho,descricao
+PROJ-ELE-PE-01-BLOCO_A_ILUM,R01,R02,Iluminação,1,Sem iluminação de emergência no hall de entrada
+PROJ-ELE-PE-01-BLOCO_A_ILUM,R01,R02,Iluminação,2,Sem ponto elétrico para sensor de presença
+PROJ-ELE-PE-02-BLOCO_B_ALIM,R02,R03,Alimentadores,1,Sem alimentação de circuito estabilizado no pavimento
+PROJ-ELE-PE-03-SUBSOLO_ALIM,R01,R03,Alimentadores,1,Sem infraestrutura provisória do quadro QL-01
+PROJ-ELE-PE-03-SUBSOLO_ALIM,R01,R03,Alimentadores,2,Sem infraestrutura provisória do quadro QL-02

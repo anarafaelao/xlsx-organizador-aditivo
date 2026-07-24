@@ -1,0 +1,9 @@
+# Dados reais de projeto — nunca commitar
+*.csv
+!items_example.csv
+*.xlsx
+!*_example.xlsx
+
+# Python
+__pycache__/
+*.pyc
